@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva tu Cabaña</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <h2>Reserva Cabañas</h2>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Cabañas</a>
+      <a href="#">Reservas</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Reserva tu Cabaña</h1>
+
+    <div id="habitaciones"></div>
+
+    <h2>Formulario de Reserva</h2>
+
+    <form id="formReserva">
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="email" id="email" placeholder="Tu email" required>
+      <input type="text" id="telefono" placeholder="Teléfono" required>
+      <input type="date" id="fechaIngreso" required>
+      <input type="date" id="fechaSalida" required>
+
+      <select id="habitacion" required>
+        <option value="">Selecciona una habitación</option>
+      </select>
+
+      <button type="submit">Reservar</button>
+    </form>
+
+    <section class="historial">
+      <h2>Reservas realizadas</h2>
+      <div id="listaReservas">
+        <p>Todavía no hay reservas cargadas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Reserva Cabañas - Proyecto Final JavaScript</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cabaña Bosque",
+    "capacidad": 4,
+    "precio": 1500,
+    "stock": 2,
+    "imagen": "bosque.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Cabaña Lago",
+    "capacidad": 6,
+    "precio": 2000,
+    "stock": 3,
+    "imagen": "lago.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Cabaña Montaña",
+    "capacidad": 2,
+    "precio": 1200,
+    "stock": 1,
+    "imagen": "montana.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Cabaña Playa",
+    "capacidad": 5,
+    "precio": 1800,
+    "stock": 2,
+    "imagen": "playa.png"
+  }
+]
